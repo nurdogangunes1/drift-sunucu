@@ -1,0 +1,16 @@
+{
+  "name": "nurdogan-gunes-drift-online",
+  "version": "1.0.0",
+  "description": "Nurdoğan Güneş Drift Oyunu - Tek Sunuculu Online (Socket.IO) Sunucusu",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.7.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
